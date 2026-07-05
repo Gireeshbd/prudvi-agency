@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClientPulse — We Book New Jobs On Your Calendar</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Reading progress bar -->
+    <div class="reading-progress-bar" id="progress-bar"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-grid">
+            <div class="header-box logo-box">
+                <a href="#" class="logo">
+                    <span class="logo-bold">Client</span><span class="logo-light">Pulse</span>
+                </a>
+            </div>
+            
+            <div class="header-box nav-box">
+                <nav class="nav-menu" id="nav-menu">
+                    <a href="#services" class="nav-link-box">Our Methods</a>
+                    <a href="#process" class="nav-link-box">How It Works</a>
+                    <a href="#compare" class="nav-link-box">Earnings Table</a>
+                    <a href="#success" class="nav-link-box">Success Stories</a>
+                    <a href="#faq" class="nav-link-box">FAQ</a>
+                </nav>
+            </div>
+
+            <div class="header-box hire-box">
+                <a href="tel:+18005550199" class="nav-link-box text-center">Hire</a>
+            </div>
+            
+            <div class="header-box contact-box">
+                <a href="#contact" class="btn-contact">Contact</a>
+            </div>
+
+            <div class="mobile-toggle-box" id="mobile-toggle" aria-label="Toggle navigation">
+                <div class="mobile-toggle-inner">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#services" class="mobile-link">Our Methods</a>
+        <a href="#process" class="mobile-link">How It Works</a>
+        <a href="#compare" class="mobile-link">Earnings Table</a>
+        <a href="#success" class="mobile-link">Success Stories</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <div class="mobile-nav-ctas">
+            <a href="tel:+18005550199" class="btn btn-outline w-full text-center">Hire</a>
+            <a href="#contact" class="btn btn-primary w-full text-center">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="assets/hero.jpg" alt="Collaborating human team in a bright modern office" class="hero-image">
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="news-ticker-badge">Source joins the OpenAI Services Partner Program</div>
+                <h1 class="hero-title">Designing intelligent systems for teams that move fast.</h1>
+                
+                <!-- Trust Stars & Avatars -->
+                <div class="trust-footer">
+                    <div class="avatar-group">
+                        <span class="avatar-mini"><i class="fa-solid fa-user"></i></span>
+                        <span class="avatar-mini"><i class="fa-solid fa-user"></i></span>
+                        <span class="avatar-mini"><i class="fa-solid fa-user"></i></span>
+                        <span class="avatar-mini"><i class="fa-solid fa-user"></i></span>
+                    </div>
+                    <div class="stars-group">
+                        <div class="stars"><i class="fa-solid fa-diamond"></i><i class="fa-solid fa-diamond"></i><i class="fa-solid fa-diamond"></i><i class="fa-solid fa-diamond"></i><i class="fa-solid fa-diamond"></i> <span class="stars-label">4.9/5</span></div>
+                        <div class="trust-subtext">Trusted by 50+ startups &amp; enterprises</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats & About Grid Section -->
+    <section class="stats-about-section">
+        <div class="container stats-about-grid">
+            <div class="about-brief">
+                <span class="about-title-tag">We're a remote-first company and operate from our offices in:</span>
+                <ul class="office-locations-list">
+                    <li><span class="square-bullet"></span> London, UK</li>
+                    <li><span class="square-bullet"></span> New York, USA</li>
+                    <li><span class="square-bullet"></span> Berlin, Germany</li>
+                    <li><span class="square-bullet"></span> Tokyo, Japan</li>
+                </ul>
+            </div>
+            
+            <div class="about-details">
+                <h2 class="about-main-text">
+                    Founded in 2020, ClientPulse® has quickly become a trusted partner for companies seeking to integrate systems into their daily operations. Our team blends strategic insight with technical precision to design systems that deliver measurable impact.
+                </h2>
+                <div class="about-actions">
+                    <a href="#contact" class="btn btn-primary">About us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Grid Panel -->
+    <section class="stats-grid-section">
+        <div class="container stats-grid-layout">
+            <div class="stats-numbers-box">
+                <div class="stat-grid-cell">
+                    <span class="stat-grid-num">4.9/5</span>
+                    <span class="stat-grid-lbl">client satisfaction rate</span>
+                </div>
+                <div class="stat-grid-cell">
+                    <span class="stat-grid-num">50+</span>
+                    <span class="stat-grid-lbl">successful client projects</span>
+                </div>
+                <div class="stat-grid-cell">
+                    <span class="stat-grid-num">40%</span>
+                    <span class="stat-grid-lbl">reduction in manual processes</span>
+                </div>
+                <div class="stat-grid-cell">
+                    <span class="stat-grid-num">12+</span>
+                    <span class="stat-grid-lbl">system and efficiency experts</span>
+                </div>
+            </div>
+            <div class="stats-visual-portrait">
+                <img src="assets/stat_portrait.jpg" alt="Professional portrait of automation expert" class="stat-portrait-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Logo Ticker -->
+    <section class="ticker-section">
+        <div class="ticker-container">
+            <h3 class="ticker-heading">We Book Appointments For Service Providers In These Industries</h3>
+            <div class="logo-slider">
+                <div class="logo-track">
+                    <div class="logo-item"><i class="fa-solid fa-bug"></i> Pest Control</div>
+                    <div class="logo-item"><i class="fa-solid fa-temperature-half"></i> HVAC / Heating</div>
+                    <div class="logo-item"><i class="fa-solid fa-shield-halved"></i> Home Security</div>
+                    <div class="logo-item"><i class="fa-solid fa-sun"></i> Solar Energy</div>
+                    <div class="logo-item"><i class="fa-solid fa-faucet-drip"></i> Plumbing</div>
+                    <div class="logo-item"><i class="fa-solid fa-home"></i> Roofing</div>
+                    <div class="logo-item"><i class="fa-solid fa-bolt"></i> Electrical</div>
+                    <div class="logo-item"><i class="fa-solid fa-tree"></i> Landscaping</div>
+                    <!-- Duplicate items for seamless scroll -->
+                    <div class="logo-item"><i class="fa-solid fa-bug"></i> Pest Control</div>
+                    <div class="logo-item"><i class="fa-solid fa-temperature-half"></i> HVAC / Heating</div>
+                    <div class="logo-item"><i class="fa-solid fa-shield-halved"></i> Home Security</div>
+                    <div class="logo-item"><i class="fa-solid fa-sun"></i> Solar Energy</div>
+                    <div class="logo-item"><i class="fa-solid fa-faucet-drip"></i> Plumbing</div>
+                    <div class="logo-item"><i class="fa-solid fa-home"></i> Roofing</div>
+                    <div class="logo-item"><i class="fa-solid fa-bolt"></i> Electrical</div>
+                    <div class="logo-item"><i class="fa-solid fa-tree"></i> Landscaping</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid / Methods -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">We help you modernize operations through</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card-item scroll-animated-item">
+                    <div class="service-card-left">
+                        <div class="service-card-header">
+                            <h3 class="service-card-title">Phone Booking Outpost</h3>
+                        </div>
+                        <p class="service-card-text">
+                            Our friendly team calls homeowners in your area. We explain what you offer, answer their basic questions, and schedule a time. No advertising dollars are spent. You pay a set fee only when we place a real job request on your calendar.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag-badge">#Friendly Outreach</span>
+                            <span class="tag-badge">#Direct Calling</span>
+                            <span class="tag-badge">#Calendar Booking</span>
+                        </div>
+                        <div class="service-action-link">
+                            <a href="#contact" class="learn-more-link">Learn more &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="service-card-right">
+                        <div class="service-number-indicator">01</div>
+                        <div class="image-clip-container">
+                            <img src="assets/service1.jpg" alt="Team member wearing phone headset making customer outreach calls" class="service-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card-item scroll-animated-item">
+                    <div class="service-card-left">
+                        <div class="service-card-header">
+                            <h3 class="service-card-title">Text Message Follow-Ups</h3>
+                        </div>
+                        <p class="service-card-text">
+                            We send simple text messages to local homeowner numbers. When they reply with interest, our agent calls them back immediately. We clarify the project requirements and schedule the appointment directly.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag-badge">#SMS Campaigns</span>
+                            <span class="tag-badge">#Prompt Callback</span>
+                            <span class="tag-badge">#Quick Booking</span>
+                        </div>
+                        <div class="service-action-link">
+                            <a href="#contact" class="learn-more-link">Learn more &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="service-card-right">
+                        <div class="service-number-indicator">02</div>
+                        <div class="image-clip-container">
+                            <img src="assets/service2.jpg" alt="A smart phone displaying simple text message conversation with a customer" class="service-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card-item scroll-animated-item">
+                    <div class="service-card-left">
+                        <div class="service-card-header">
+                            <h3 class="service-card-title">Homeowner Email Campaigns</h3>
+                        </div>
+                        <p class="service-card-text">
+                            We send friendly service emails to local residents who match your ideal client profile. When a homeowner responds asking for a quote or detail, we follow up immediately and secure the booking for you.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag-badge">#Email Campaigns</span>
+                            <span class="tag-badge">#Smart Followup</span>
+                            <span class="tag-badge">#Confirmed Schedule</span>
+                        </div>
+                        <div class="service-action-link">
+                            <a href="#contact" class="learn-more-link">Learn more &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="service-card-right">
+                        <div class="service-number-indicator">03</div>
+                        <div class="image-clip-container">
+                            <img src="assets/service3.jpg" alt="A computer screen showing sent emails with orange message graphics floating around" class="service-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card-item scroll-animated-item">
+                    <div class="service-card-left">
+                        <div class="service-card-header">
+                            <h3 class="service-card-title">Local Community Board Posts</h3>
+                        </div>
+                        <p class="service-card-text">
+                            We write clean, simple posts about your services in local Facebook Groups, Craigslist, and Nextdoor. When neighbors ask for help, our staff responds to their comments instantly and secures the booking.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag-badge">#Community Focus</span>
+                            <span class="tag-badge">#Organic Reach</span>
+                            <span class="tag-badge">#Fast Response</span>
+                        </div>
+                        <div class="service-action-link">
+                            <a href="#contact" class="learn-more-link">Learn more &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="service-card-right">
+                        <div class="service-number-indicator">04</div>
+                        <div class="image-clip-container">
+                            <img src="assets/service4.jpg" alt="Map on screen with glowing lines representing local community connections" class="service-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card-item scroll-animated-item">
+                    <div class="service-card-left">
+                        <div class="service-card-header">
+                            <h3 class="service-card-title">Social Network Messaging</h3>
+                        </div>
+                        <p class="service-card-text">
+                            For services targeting other businesses (commercial HVAC, bulk property security), we connect directly with owners via professional platforms. We message them, handle the back-and-forth, and schedule the call.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag-badge">#Social Outreach</span>
+                            <span class="tag-badge">#Professional Outreach</span>
+                            <span class="tag-badge">#B2B Connection</span>
+                        </div>
+                        <div class="service-action-link">
+                            <a href="#contact" class="learn-more-link">Learn more &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="service-card-right">
+                        <div class="service-number-indicator">05</div>
+                        <div class="image-clip-container">
+                            <img src="assets/service5.jpg" alt="A digital graphic showing network paths connecting people around a digital globe" class="service-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">How we turn ideas into intelligent systems.</h2>
+                <p class="section-subtitle">ClientPulse® guides you through a focused, four-step process that blends strategic insight, technical precision, and measurable outcomes.</p>
+            </div>
+
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card scroll-animated-item">
+                    <div class="process-number">01</div>
+                    <h3 class="process-card-title">We Buy the Lists</h3>
+                    <p class="process-card-text">
+                        We spend money to buy lists of homeowners in your area. We verify their names, numbers, and addresses.
+                    </p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="process-card scroll-animated-item">
+                    <div class="process-number">02</div>
+                    <h3 class="process-card-title">We Start Outreach</h3>
+                    <p class="process-card-text">
+                        Our calling team phones them, texts them, or sends friendly emails. We explain how you can help them.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-card scroll-animated-item">
+                    <div class="process-number">03</div>
+                    <h3 class="process-card-title">We Answer Questions</h3>
+                    <p class="process-card-text">
+                        When someone wants to book, our team explains your service details and notes down their issues.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-card scroll-animated-item">
+                    <div class="process-number">04</div>
+                    <h3 class="process-card-title">We Book the Date</h3>
+                    <p class="process-card-text">
+                        We place the homeowner's details directly onto your calendar. You show up, do the job, and get paid!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earnings Comparison Table Section -->
+    <section class="compare-section" id="compare">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Results that move businesses forward.</h2>
+                <p class="section-subtitle">From startups to global enterprises, our clients trust ClientPulse® to build automation strategies that create efficiency and long-term value.</p>
+            </div>
+
+            <div class="table-wrapper scroll-animated-item">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Method</th>
+                            <th>How Hard Is It?</th>
+                            <th>Cost to Start</th>
+                            <th>What You Earn Per Appointment</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="table-method-name">
+                                    Phone Calls &amp; Booking
+                                </div>
+                            </td>
+                            <td><span class="status-badge status-medium">Medium</span></td>
+                            <td>$50 – $100 <small>(for leads list)</small></td>
+                            <td class="font-bold text-highlight">$60 – $100</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="table-method-name">
+                                    Text Message Follow-Ups
+                                </div>
+                            </td>
+                            <td><span class="status-badge status-easy">Easy</span></td>
+                            <td>$20 – $50 <small>(monthly tool fee)</small></td>
+                            <td class="font-bold text-highlight">$60 – $85</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="table-method-name">
+                                    Email Campaigns
+                                </div>
+                            </td>
+                            <td><span class="status-badge status-easy">Easy</span></td>
+                            <td>$0 <small>(using free tools)</small></td>
+                            <td class="font-bold text-highlight">$40 – $60</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="table-method-name">
+                                    Facebook &amp; Craigslist Posts
+                                </div>
+                            </td>
+                            <td><span class="status-badge status-easy">Easy</span></td>
+                            <td>$0 <small>(free websites)</small></td>
+                            <td class="font-bold text-highlight">$40 – $60</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>    <!-- Success Stories / Testimonials Section -->
+    <section class="success-section" id="success">
+        <div class="container success-grid">
+            <div class="success-left scroll-animated-item">
+                <h2 class="section-title">What our clients say about working with ClientPulse®.</h2>
+                <p class="section-subtitle" style="margin-bottom: 40px; color: var(--text-muted);">Hear from the companies that rely on ClientPulse to build, scale, and innovate with efficiency every day.</p>
+                
+                <!-- Testimonial Slider Wrapper -->
+                <div class="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active" id="slide-0">
+                        <p class="testimonial-text">
+                            "They booked 45 confirmed appointments for my HVAC company in Ohio in just 3 weeks! I did not spend a single dollar on ads. I only paid when a homeowner agreed to a meeting. This changed my business."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-details">
+                                <h4 class="client-name">Mark S.</h4>
+                                <span class="client-role">HVAC Business Owner, Ohio</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide" id="slide-1">
+                        <p class="testimonial-text">
+                            "Finding new homeowners for my pest control service used to take all my time. Now, I just open my phone and see 8 confirmed house appointments every week. Easy to work with and transparent fees."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-details">
+                                <h4 class="client-name">David L.</h4>
+                                <span class="client-role">Pest Control Expert, Florida</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide" id="slide-2">
+                        <p class="testimonial-text">
+                            "We set up home security systems. This team started calling homeowners, and within 5 days we had 12 sales meetings booked. Best part? Zero risk. No upfront marketing fees, pay only for bookings."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-details">
+                                <h4 class="client-name">Sarah K.</h4>
+                                <span class="client-role">Home Security Manager, Texas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial controls -->
+                <div class="testimonial-controls">
+                    <button class="control-btn" id="prev-testimonial" aria-label="Previous story">
+                        <i class="fa-solid fa-arrow-left"></i> Previous
+                    </button>
+                    <button class="control-btn" id="next-testimonial" aria-label="Next story">
+                        Next <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="success-right scroll-animated-item">
+                <div class="success-card-badge">
+                    <div class="sc-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div>
+                        <div class="sc-title">Average Results</div>
+                        <div class="sc-desc">10 - 15 jobs booked weekly</div>
+                    </div>
+                </div>
+                <div class="success-box">
+                    <div class="sb-content">
+                        <span class="sb-title">Zero Upfront Marketing Costs</span>
+                        <p class="sb-text">We handle the caller list costs, scripts, and phone charges. You only pay for confirmed, ready-to-talk homeowners booked onto your calendar.</p>
+                        <div class="sb-ctas">
+                            <a href="#contact" class="btn btn-secondary">Contact us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+        <div class="container faq-grid">
+            <div class="faq-left scroll-animated-item">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Here are simple answers to common questions about our service.</p>
+                <div class="faq-contact-card">
+                    <p class="fcc-text">Still have a question? Talk to us today.</p>
+                    <div class="fcc-buttons">
+                        <a href="#contact" class="btn btn-secondary">Contact us</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-right scroll-animated-item">
+                <!-- Accordion 1 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>How much does it cost?</span>
+                        <i class="fa-solid fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>We charge zero upfront advertising fees. You only pay a flat cost when we successfully schedule a verified appointment on your calendar. If we don't book any appointments, you pay nothing.</p>
+                    </div>
+                </div>
+
+                <!-- Accordion 2 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>What industries do you work with?</span>
+                        <i class="fa-solid fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>We work with almost any home service or local business! Our main partners are Pest Control providers, HVAC / Heating technicians, Home Security setup teams, Roofers, Plumbers, and Solar installers.</p>
+                    </div>
+                </div>
+
+                <!-- Accordion 3 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>How fast do we get new appointments?</span>
+                        <i class="fa-solid fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Our agents usually launch phone and text campaigns within 48 hours of starting. Most partners see their first booked appointments on their calendars within the first 3 to 5 days.</p>
+                    </div>
+                </div>
+
+                <!-- Accordion 4 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Do I need to write scripts or buy lists?</span>
+                        <i class="fa-solid fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>No! We handle everything. We write all calling scripts, compose text templates, and buy verified homeowner lists. You don't have to write anything or deal with technical settings.</p>
+                    </div>
+                </div>
+
+                <!-- Accordion 5 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Are these homeowners ready to buy?</span>
+                        <i class="fa-solid fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes. Our agents speak to them, verify that they need the service, confirm they own the home, and agree to a specific time for you to call or visit. We only book people who are genuinely interested.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-card scroll-animated-item">
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <div class="badge-tag tag-primary">Get In Touch</div>
+                        <h2 class="contact-title">Let Us Fill Your Calendar With Jobs</h2>
+                        <p class="contact-desc">
+                            Fill out this simple form, and our representative will reach out to show you how we can schedule homeowners for your business. Or, call us directly!
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <div class="cd-item">
+                                <div class="cd-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <div class="cd-label">Call Us Directly:</div>
+                                    <a href="tel:+18005550199" class="cd-value">+1 (800) 555-0199</a>
+                                </div>
+                            </div>
+                            <div class="cd-item">
+                                <div class="cd-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <div class="cd-label">Email Us:</div>
+                                    <a href="mailto:hello@clientpulse.com" class="cd-value">hello@clientpulse.com</a>
+                                </div>
+                            </div>
+                            <div class="cd-item">
+                                <div class="cd-icon"><i class="fa-solid fa-shield-check"></i></div>
+                                <div>
+                                    <div class="cd-label">Our Guarantee:</div>
+                                    <span class="cd-value">Zero Ad Spend Required</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-panel">
+                        <form id="appointment-form" class="appointment-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g., John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="business" class="form-label">Business Name</label>
+                                    <input type="text" id="business" name="business" class="form-input" placeholder="e.g., John's Pest Control" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="(555) 000-0000" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="industry" class="form-label">Your Industry</label>
+                                <select id="industry" name="industry" class="form-input select-input" required>
+                                    <option value="" disabled selected>Select your industry</option>
+                                    <option value="pest-control">Pest Control</option>
+                                    <option value="hvac">HVAC / Heating &amp; Cooling</option>
+                                    <option value="security">Home Security</option>
+                                    <option value="solar">Solar Energy</option>
+                                    <option value="plumbing">Plumbing</option>
+                                    <option value="roofing">Roofing</option>
+                                    <option value="other">Other Service Industry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Tell Us About Your Business (Optional)</label>
+                                <textarea id="message" name="message" class="form-input textarea-input" placeholder="How many appointments are you looking for each week?"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-secondary w-full text-center" id="submit-btn">
+                                Submit Call Request
+                            </button>
+                            <div class="form-success-msg" id="form-success-msg">
+                                <i class="fa-solid fa-circle-check"></i> Thank you! We received your request and will call you back within 2 hours.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">
+                    <span class="logo-bold">Client</span><span class="logo-light" style="color: rgba(255, 255, 255, 0.65);">Pulse</span>
+                </a>
+                <p class="footer-about">
+                    We call, text, and message homeowners in the USA to book new service jobs straight onto your business calendar. Guaranteed and risk-free.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4 class="footer-title">Methods</h4>
+                <a href="#services">Direct Calling</a>
+                <a href="#services">Text Campaigns</a>
+                <a href="#services">Email Outbox</a>
+                <a href="#services">Community Boards</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Quick Links</h4>
+                <a href="#process">How It Works</a>
+                <a href="#compare">Earnings Comparison</a>
+                <a href="#success">Partner Stories</a>
+                <a href="#faq">FAQ</a>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Details</a>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 ClientPulse. All rights reserved. Designed for smart and fast-moving service providers.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
